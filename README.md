@@ -1,6 +1,6 @@
-# HuntWise Privacy Policy
+# Świadomy Myśliwy Privacy Policy
 
-This repository hosts the public privacy policy page for the HuntWise mobile app.
+This repository hosts the public privacy policy page for the Świadomy Myśliwy mobile app.
 
 - Purpose: provide a public URL required by Google Play Console.
 - Scope: legal/privacy document only.
