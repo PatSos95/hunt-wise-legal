@@ -1,2 +1,10 @@
-# hunt-wise-legal
-Public privacy policy for the HuntWise mobile app (Google Play compliance).
+# HuntWise Privacy Policy
+
+This repository hosts the public privacy policy page for the HuntWise mobile app.
+
+- Purpose: provide a public URL required by Google Play Console.
+- Scope: legal/privacy document only.
+- Note: this repository does not contain application source code.
+
+Privacy Policy:
+- https://PatSos95.github.io/hunt-wise-legal/privacy-policy.html
